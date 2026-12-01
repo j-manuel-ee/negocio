@@ -1,0 +1,20 @@
+body{padding-bottom:calc(70px + env(safe-area-inset-bottom));background:#f4f6f5;-webkit-tap-highlight-color:transparent}
+header{position:sticky;top:0;z-index:20;background:#198754;color:#fff;display:flex;justify-content:space-between;align-items:center;padding:10px 14px}
+header select{width:auto;max-width:150px}
+main{padding:10px;max-width:640px;margin:auto}
+.btn,.form-control,.form-select{min-height:46px;font-size:1rem}
+nav{position:fixed;bottom:0;left:0;right:0;z-index:20;display:flex;background:#fff;border-top:1px solid #ddd;padding-bottom:env(safe-area-inset-bottom)}
+nav button{flex:1;border:0;background:none;padding:10px 0;font-size:.8rem;color:#666}
+nav button span{display:block;font-size:1.4rem}
+nav button.on{color:#198754;font-weight:700}
+#lock{position:fixed;inset:0;z-index:50;background:#198754;display:flex;align-items:center;justify-content:center;padding:20px}
+.lockbox{background:#fff;border-radius:16px;padding:24px;width:100%;max-width:320px;text-align:center}
+.total{font-size:1.8rem;font-weight:700;text-align:center}
+.card{border:0;box-shadow:0 1px 3px rgba(0,0,0,.1)}
+.card b{font-size:1.05rem}
+.qty button{width:38px;height:38px;padding:0;min-height:0}
+#toasts{position:fixed;top:60px;left:10px;right:10px;z-index:60;pointer-events:none}
+.toast-lite{padding:9px 14px;border-radius:10px;color:#fff;margin-bottom:6px;font-size:.9rem;box-shadow:0 2px 6px rgba(0,0,0,.25)}
+.chartbox{position:relative;height:250px}
+.list-group-item{display:flex;justify-content:space-between;align-items:center;gap:8px}
+[hidden]{display:none!important}
